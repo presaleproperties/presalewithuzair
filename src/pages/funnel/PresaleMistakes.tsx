@@ -31,7 +31,7 @@ const PresaleMistakes = () => (
     h1="7 Presale Mistakes That Happen Before the Keys."
     eyebrow="Buyer Beware"
     breadcrumbName="Presale Mistakes Fraser Valley"
-    intro="I've helped 450+ families purchase new homes. The mistakes I worry about aren't usually dramatic. They're small assumptions made early that become expensive problems later. Here are seven worth avoiding."
+    intro="I've helped buyers purchase 500+ new homes. The mistakes I worry about aren't usually dramatic. They're small assumptions made early that become expensive problems later. Here are seven worth avoiding."
     faqs={faqs}
   >
     <h2>Mistake 1 — Falling in love with the project before comparing the market</h2>

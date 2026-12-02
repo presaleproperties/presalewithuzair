@@ -221,16 +221,16 @@ const Contact = () => {
                 <div className="mt-8 pt-6 divider-t">
                   <div className="grid grid-cols-3 gap-4 text-center">
                     <div>
-                      <p className="text-xl font-display font-bold text-foreground">450+</p>
-                      <p className="text-[11px] text-muted-foreground mt-1 uppercase tracking-wider">Units Sold</p>
+                      <p className="text-xl font-display font-bold text-foreground">500+</p>
+                      <p className="text-[11px] text-muted-foreground mt-1 uppercase tracking-wider">Homes sold</p>
                     </div>
                     <div>
-                      <p className="text-xl font-display font-bold text-foreground">$250M+</p>
-                      <p className="text-[11px] text-muted-foreground mt-1 uppercase tracking-wider">Volume</p>
+                      <p className="text-xl font-display font-bold text-foreground">6+</p>
+                      <p className="text-[11px] text-muted-foreground mt-1 uppercase tracking-wider">Years in new construction</p>
                     </div>
                     <div>
-                      <p className="text-xl font-display font-bold text-foreground">5 Yrs</p>
-                      <p className="text-[11px] text-muted-foreground mt-1 uppercase tracking-wider">Presale Focus</p>
+                      <p className="text-xl font-display font-bold text-foreground">4.9★</p>
+                      <p className="text-[11px] text-muted-foreground mt-1 uppercase tracking-wider">36 Google Reviews</p>
                     </div>
                   </div>
                 </div>

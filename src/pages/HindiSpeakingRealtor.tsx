@@ -59,7 +59,7 @@ const HindiSpeakingRealtor = () => (
       A first-generation buying family is often working from advice that circulates within the community: a cousin who bought in 2021, a family friend who says presale always goes up, a sales rep who was warm and spoke a familiar language. Warmth is not representation. The person at the presentation centre is paid by the developer and is contractually working for the developer, whatever language they greet you in.
     </p>
     <p>
-      I have never represented a developer, and I don't intend to. I was born in Pakistan, raised in Surrey, and spent 10 years at the City of Surrey in planning and bylaws before real estate — which is why I look at what's approved around a site, what's coming next and how a neighbourhood will function years from now, rather than at the rendering on the wall. I've helped more than 450 families buy new homes, and I've told plenty of them to wait.
+      I have never represented a developer, and I don't intend to. I was born in Pakistan, raised in Surrey, and spent 10 years at the City of Surrey in planning and bylaws before real estate — which is why I look at what's approved around a site, what's coming next and how a neighbourhood will function years from now, rather than at the rendering on the wall. I've helped buyers purchase more than 500 new homes, and I've told plenty of them to wait.
     </p>
 
     <h2>Talk to me before registering at a sales centre.</h2>

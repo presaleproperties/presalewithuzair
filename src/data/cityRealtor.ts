@@ -28,7 +28,7 @@ export interface CityRealtorContent {
 }
 
 const desc = (city: string) =>
-  `Looking for a presale realtor in ${city}? Uzair Muhammad represents buyers only — VIP allocations, deposit-structure advice, 450 families helped. Free 15-min call.`;
+  `Looking for a presale realtor in ${city}? Uzair Muhammad represents buyers only — VIP allocations, deposit-structure advice, 500+ homes sold. Free 15-min call.`;
 
 const build = (
   city: string,

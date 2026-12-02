@@ -36,7 +36,7 @@ const TEL = "+17782313592";
 
 /** Uzair's personal proof line. Matches trustSignals — do not invent numbers. */
 const PROOF =
-  "I've helped 450+ families buy more than $200M in new homes over five years, with only 2 defaults.";
+  "I've helped buyers purchase 500+ new homes over 6+ years of new construction experience, with only 2 defaults.";
 
 const NOT_ADVICE =
   "This is general information, not legal, tax or accounting advice. Assignment sales have real tax consequences — talk to a lawyer and a CPA who work in BC real estate before you sign anything.";

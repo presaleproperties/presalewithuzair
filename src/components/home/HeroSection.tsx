@@ -23,8 +23,8 @@ const serviceAreas = [
 const languages = ["English", "Punjabi", "Hindi", "Urdu"];
 
 const proofPoints = [
-  { value: "450+", label: "Families helped" },
-  { value: "$250M+", label: "In new homes" },
+  { value: "500+", label: "Homes sold" },
+  { value: "6+", label: "Years in new construction" },
   { value: "4.9★", label: "Rated on Google" },
 ];
 

@@ -96,7 +96,7 @@ const LandingPage = () => {
               }} transition={{
                 delay: 0.2
               }} className="flex flex-wrap justify-start gap-2 text-foreground/60 text-xs">
-                  <span className="bg-card px-3 py-1.5 rounded-sm border border-border/70">✓ 450+ Families Helped</span>
+                  <span className="bg-card px-3 py-1.5 rounded-sm border border-border/70">✓ 500+ Homes Sold</span>
                   
                   <span className="bg-card px-3 py-1.5 rounded-sm border border-border/70">✓ Buyer-Side Guidance</span>
                   <span className="bg-card px-3 py-1.5 rounded-sm border border-border/70">English · Punjabi · Urdu · Hindi</span>

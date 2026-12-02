@@ -20,7 +20,7 @@ export const BookingContextSection = () => {
               {[
                 { icon: Shield, text: "Buyer-side presale guidance." },
                 { icon: Languages, text: "English, Punjabi, Hindi & Urdu." },
-                { icon: Clock, text: "450+ families helped." },
+                { icon: Clock, text: "500+ homes sold." },
               ].map(({ icon: Icon, text }) => (
                 <li key={text} className="flex items-start gap-3">
                   <Icon className="h-4 w-4 text-primary mt-1 shrink-0" strokeWidth={2.25} />
@@ -30,9 +30,9 @@ export const BookingContextSection = () => {
             </ul>
 
             <div className="hidden lg:flex items-center gap-3 mt-8 text-sm text-foreground/70">
-              <span className="font-semibold text-foreground">450+ families helped</span>
+              <span className="font-semibold text-foreground">500+ homes sold</span>
               <span className="text-foreground/30">·</span>
-              <span className="font-semibold text-foreground">$250M+ in new-home purchases</span>
+              <span className="font-semibold text-foreground">6+ years in new construction</span>
             </div>
           </div>
 

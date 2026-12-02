@@ -53,8 +53,8 @@ const SwitchingAgents = () => (
       guarantee of a sale. A lot of agents have quietly stopped taking them.
     </p>
     <p>
-      I have not. Presale contracts are the only thing I do. I have helped 450+ families buy more than
-      $250M in new homes over five years, with only 2 defaults.
+      I have not. Presale contracts are the only thing I do. I have helped buyers purchase 500+ new homes over
+      6+ years of new construction experience, with only 2 defaults.
     </p>
 
     <h2>What you actually owe your original agent</h2>

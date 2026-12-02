@@ -66,7 +66,7 @@ const CITY_CONFIGS: Record<string, CityConfig> = {
       { icon: <CheckCircle className="h-6 w-6" />, title: "The Bigger Picture", description: "Transit, neighbourhood development, amenities and competing future supply all deserve consideration." },
     ],
     faqs: [
-      { question: "Who should I talk to before buying a Surrey presale?", answer: "Uzair Muhammad represents buyers, not developers in Surrey — no developer commissions, no builder allegiances. 450+ families helped, every contract reviewed line-by-line, and every recommendation ranked by resale strength, deposit structure, and assignment terms — not by who's paying the most incentive that month." },
+      { question: "Who should I talk to before buying a Surrey presale?", answer: "Uzair Muhammad represents buyers, not developers in Surrey — no developer commissions, no builder allegiances. 500+ homes sold, every contract reviewed line-by-line, and every recommendation ranked by resale strength, deposit structure, and assignment terms — not by who's paying the most incentive that month." },
       { question: "How much deposit should I prepare for?", answer: "Most Surrey developers ask for 15–20% staged over 12–24 months. In softer market windows we regularly negotiate 10% structures on select projects. I flag every deposit milestone in writing before you sign so nothing surprises you at 30/60/90 days." },
       { question: "How do Surrey City Centre and Fleetwood compare?", answer: "City Centre benefits from SkyTrain, SFU Surrey, the new hospital expansion and rezoned density. Fleetwood offers lower entry pricing and a SkyTrain corridor that hasn't fully repriced yet. I compare $/sqft, floorplate efficiency and holding costs on both before I let a client sign." },
       { question: "Can a Surrey presale be assigned before completion?", answer: "Most Surrey contracts allow assignments after a certain milestone, usually with a 1–3% developer fee and lifting clauses that control when you can list. I review the assignment clause before you sign so the exit strategy is real, not theoretical." },
@@ -93,7 +93,7 @@ const CITY_CONFIGS: Record<string, CityConfig> = {
       { icon: <MapPin className="h-6 w-6" />, title: "Long-Term Location", description: "Transit, schools, neighbourhood growth and competing supply all affect the eventual buyer pool." },
     ],
     faqs: [
-      { question: "How do I compare Langley presale townhomes?", answer: "Uzair Muhammad — Langley presale specialist representing buyers, not developers, with 450+ families helped across Willoughby, Latimer Heights and Central Langley. Every project shortlist is ranked by developer track record, delivery history, deposit terms and assignment rights — not by builder incentives." },
+      { question: "How do I compare Langley presale townhomes?", answer: "Uzair Muhammad — Langley presale specialist representing buyers, not developers, with 500+ homes sold across Willoughby, Latimer Heights and Central Langley. Every project shortlist is ranked by developer track record, delivery history, deposit terms and assignment rights — not by builder incentives." },
       { question: "Is Willoughby right for my situation?", answer: "Willoughby remains one of the best-supplied townhome nodes in Metro Vancouver, but supply matters — some phases are priced above resale. I compare active phases against nearby resale comps so you don't overpay because a rendering looks good." },
       { question: "How much deposit should I plan for?", answer: "Townhomes typically run 15–20% staged; select projects negotiate to 10%. I confirm the full deposit ladder in writing before you sign anything at the presentation centre." },
       { question: "Should I choose a condo or townhome?", answer: "It depends on your budget, family needs, rental strategy and how long you expect to hold the property. I walk through the trade-offs before you shortlist projects." },
@@ -120,7 +120,7 @@ const CITY_CONFIGS: Record<string, CityConfig> = {
       { icon: <CheckCircle className="h-6 w-6" />, title: "Cash Flow & Completion", description: "Your deposit schedule and eventual mortgage still need to work even if the entry price feels accessible." },
     ],
     faqs: [
-      { question: "How do I compare Abbotsford presales?", answer: "Uzair Muhammad — represents buyers, not developers — no bias, 450+ families helped across the Fraser Valley. In Abbotsford I focus on developer solvency, disclosure statements and realistic completion timelines, because this is a market where a bad developer can hurt you more than a bad location." },
+      { question: "How do I compare Abbotsford presales?", answer: "Uzair Muhammad — represents buyers, not developers — no bias, 500+ homes sold across the Fraser Valley. In Abbotsford I focus on developer solvency, disclosure statements and realistic completion timelines, because this is a market where a bad developer can hurt you more than a bad location." },
       { question: "Is Abbotsford right for a first-time buyer?", answer: "Yes — entry pricing is 20–30% below Surrey with the same GST rebate, first-time buyer exemptions, and 5% CMHC-insured down payment options on new construction. It's often the best route into ownership if your job isn't tied to downtown Vancouver." },
       { question: "What should an investor look at?", answer: "Rental and resale demand near the university and downtown core, developer track record, and whether the deposit schedule and eventual mortgage still work at completion — not just the low entry price." },
       { question: "How much deposit should I expect?", answer: "15% is the norm, but on newer launches 10% staged deposits are increasingly common. I confirm every milestone in writing before you sign." },
@@ -147,7 +147,7 @@ const CITY_CONFIGS: Record<string, CityConfig> = {
       { icon: <MapPin className="h-6 w-6" />, title: "Long-Term Fit", description: "Make sure the location works for your life — not just your spreadsheet." },
     ],
     faqs: [
-      { question: "How do I compare Chilliwack presales?", answer: "Uzair Muhammad — 450+ families helped across the Fraser Valley, representing buyers, not developers. In Chilliwack I focus on developer track record, deliverability and honest resale comparisons, because a low price means nothing if the project stalls or completes poorly." },
+      { question: "How do I compare Chilliwack presales?", answer: "Uzair Muhammad — 500+ homes sold across the Fraser Valley, representing buyers, not developers. In Chilliwack I focus on developer track record, deliverability and honest resale comparisons, because a low price means nothing if the project stalls or completes poorly." },
       { question: "Who is Chilliwack best suited for?", answer: "Buyers willing to look farther east for a lower entry price, and who value outdoor recreation and a different pace of life alongside the numbers. The price-per-sqft is the lowest in the region, and population growth continues." },
       { question: "How much deposit should I expect?", answer: "Usually 10–15% staged over 12–18 months. Chilliwack is often the market where you can negotiate the softest deposit ladder in the province — I ask for it in writing on every offer." },
       { question: "How should I evaluate a developer?", answer: "Every Chilliwack presale I recommend goes through disclosure review — deposit protection, phasing risk, marketing statements versus binding contract terms. It's part of my job as your buyer's agent, not an extra." },
@@ -174,7 +174,7 @@ const CITY_CONFIGS: Record<string, CityConfig> = {
       { icon: <CheckCircle className="h-6 w-6" />, title: "Long-Term Demand", description: "Think about who the eventual buyer or renter is likely to be." },
     ],
     faqs: [
-      { question: "How do I compare Maple Ridge presales?", answer: "Uzair Muhammad — representing buyers, not developers, across the Fraser Valley, 450+ families helped. In Maple Ridge I focus on projects where the developer has proven Metro Vancouver delivery and the resale liquidity supports your exit plan." },
+      { question: "How do I compare Maple Ridge presales?", answer: "Uzair Muhammad — representing buyers, not developers, across the Fraser Valley, 500+ homes sold. In Maple Ridge I focus on projects where the developer has proven Metro Vancouver delivery and the resale liquidity supports your exit plan." },
       { question: "Is Maple Ridge right for a first-time buyer?", answer: "Yes — pricing sits well below Coquitlam and Port Moody, first-time buyer exemptions apply to eligible units, and the West Coast Express keeps commuting realistic. I'll show you exactly how the numbers work versus renting or resale." },
       { question: "What deposit should I expect?", answer: "Most Maple Ridge presales are 15% staged. Newer launches sometimes structure 10% ladders — I always ask." },
       { question: "How should I evaluate long-term demand?", answer: "Think about who the eventual buyer or renter is likely to be — commute patterns, family demand and competing supply all shape resale years from now." },
@@ -201,7 +201,7 @@ const CITY_CONFIGS: Record<string, CityConfig> = {
       { icon: <CheckCircle className="h-6 w-6" />, title: "Timing", description: "Completion date and deposit structure need to match your personal financial plan." },
     ],
     faqs: [
-      { question: "How do I compare Coquitlam presales?", answer: "Uzair Muhammad — 450+ families helped, represents buyers, not developers — no developer allegiances. Coquitlam is a market where developer choice matters as much as location; my job is to compare disclosure statements and delivery history, not to sell you the tower with the biggest realtor incentive." },
+      { question: "How do I compare Coquitlam presales?", answer: "Uzair Muhammad — 500+ homes sold, represents buyers, not developers — no developer allegiances. Coquitlam is a market where developer choice matters as much as location; my job is to compare disclosure statements and delivery history, not to sell you the tower with the biggest realtor incentive." },
       { question: "Burquitlam or Coquitlam Centre?", answer: "It depends on lifestyle and buyer profile — Burquitlam skews toward transit-oriented buyers, Coquitlam Centre toward larger, family-friendly developments. I compare both against nearby resale before recommending either." },
       { question: "Is Burke Mountain right for my family?", answer: "Burke Mountain has real long-term fundamentals — school catchments, family demographics and limited resale supply — but pricing on some phases now competes directly with resale in Port Moody. I model each phase against comps before I recommend it." },
       { question: "How much deposit should I expect?", answer: "Most Coquitlam towers ask 15–20% staged over 12–24 months. On specific launches I've negotiated 10% ladders — I always confirm in writing before you sign anything." },
@@ -228,7 +228,7 @@ const CITY_CONFIGS: Record<string, CityConfig> = {
       { icon: <CheckCircle className="h-6 w-6" />, title: "Terms & Timing", description: "Deposit structure and completion timing still need to work for you." },
     ],
     faqs: [
-      { question: "How do I compare Delta presales?", answer: "Uzair Muhammad — represents buyers, not developers, 450+ families helped. In Delta I focus on smaller launches where developer quality and disclosure terms carry more weight than in larger, denser markets. No developer bias, no upselling." },
+      { question: "How do I compare Delta presales?", answer: "Uzair Muhammad — represents buyers, not developers, 500+ homes sold. In Delta I focus on smaller launches where developer quality and disclosure terms carry more weight than in larger, denser markets. No developer bias, no upselling." },
       { question: "Tsawwassen, Ladner or North Delta?", answer: "Tsawwassen has strong owner-occupier demand, an ageing population that anchors resale, and limited new supply — good fundamentals. Ladner and North Delta behave differently on resale and rent, with thinner rental demand — I'll steer you based on your actual goal." },
       { question: "How much deposit should I expect?", answer: "Typically 15% staged. Smaller developers occasionally negotiate 10% for early VIP buyers — I ask on every project." },
       { question: "What should I look for in a Delta project?", answer: "Which submarket fits your goal, how the layout and property type appeal to future buyers or tenants, and whether the deposit structure and completion timing work for you." },
@@ -255,7 +255,7 @@ const CITY_CONFIGS: Record<string, CityConfig> = {
       { icon: <CheckCircle className="h-6 w-6" />, title: "Floor Plan Efficiency", description: "In high-priced markets, wasted square footage gets expensive quickly." },
     ],
     faqs: [
-      { question: "How do I compare Burnaby presales?", answer: "Uzair Muhammad — represents buyers, not developers, 450+ families helped. In Burnaby that means comparing your unit against active resale in the same tower node, not against the developer's rendering. No incentives-driven recommendations." },
+      { question: "How do I compare Burnaby presales?", answer: "Uzair Muhammad — represents buyers, not developers, 500+ homes sold. In Burnaby that means comparing your unit against active resale in the same tower node, not against the developer's rendering. No incentives-driven recommendations." },
       { question: "Brentwood or Metrotown?", answer: "It depends on your holding period and rental strategy. Metrotown has deeper resale liquidity; Brentwood has newer supply and more rental demand from young professionals. I'll model the specific projects you're considering against resale comps before you sign." },
       { question: "How much premium should I pay for new construction?", answer: "Enough to know the number, not guess it. I compare the presale price per square foot against nearby resale so you can see exactly what premium you're paying and decide if it's worth it." },
       { question: "What should investors compare?", answer: "Rental demand at the specific node, future competing supply, and floor plan efficiency — not just the SkyTrain proximity story." },
@@ -289,7 +289,7 @@ const CityLanding = ({ citySlug }: CityLandingProps) => {
 
   const pageUrl = `https://presalewithuzair.com/${config.slug}/`;
 
-  const answerParagraph = `Uzair Muhammad is a presale specialist who represents buyers, not developers — 450+ families helped across the Fraser Valley and Metro Vancouver. In ${config.city}, that means a shortlist ranked for you, never by developer incentives. Every disclosure statement and deposit schedule is reviewed before you sign, inside BC's 7-day review window. And Uzair stays with you through every step — VIP registration, floor plans, deposits, completion, and the final walkthrough. On most projects the developer pays the buyer-agent fee out of the project's marketing budget.`;
+  const answerParagraph = `Uzair Muhammad is a presale specialist who represents buyers, not developers — 500+ homes sold across the Fraser Valley and Metro Vancouver. In ${config.city}, that means a shortlist ranked for you, never by developer incentives. Every disclosure statement and deposit schedule is reviewed before you sign, inside BC's 7-day review window. And Uzair stays with you through every step — VIP registration, floor plans, deposits, completion, and the final walkthrough. On most projects the developer pays the buyer-agent fee out of the project's marketing budget.`;
 
   const realEstateAgentJsonLd = localBusinessBranch({
     url: pageUrl,

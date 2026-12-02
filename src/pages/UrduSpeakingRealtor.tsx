@@ -59,7 +59,7 @@ const UrduSpeakingRealtor = () => (
       Before real estate I spent 10 years with the City of Surrey in planning and bylaws. That background doesn't make me your lawyer or your accountant, but it does mean I look past the show suite: what's zoned nearby, what's already approved, how much competing supply is coming, and whether the neighbourhood in the rendering is the neighbourhood you'll actually get. That's the part of a presale decision most buyers never see, and it's usually the part that decides how the purchase feels in five years.
     </p>
     <p>
-      I've helped more than 450 families buy new homes, I represent buyers only, and I have never represented a developer. When a project doesn't fit the family in front of me, I say so — including when the honest advice is to wait or to buy resale instead.
+      I've helped buyers purchase more than 500 new homes, I represent buyers only, and I have never represented a developer. When a project doesn't fit the family in front of me, I say so — including when the honest advice is to wait or to buy resale instead.
     </p>
 
     <h2>Talk to me before you register at a sales centre.</h2>
